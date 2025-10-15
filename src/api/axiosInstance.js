@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:8080";
+const API_URL = "https://final-project-w3tx.onrender.com";
 
 const api = axios.create({
   baseURL: API_URL,
